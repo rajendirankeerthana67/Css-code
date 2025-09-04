@@ -1,0 +1,31 @@
+/* CSS Example */
+body {
+  background-color: #f0f8ff;   /* Light background */
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 0;
+}
+
+h1 {
+  color: #2c3e50;   /* Dark blue */
+  text-align: center;
+}
+
+h2 {
+  color: #16a085;   /* Teal */
+}
+
+p {
+  font-size: 16px;
+  color: #333;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+li {
+  color: #8e44ad;   /* Purple */
+  font-weight: bold;
+}
